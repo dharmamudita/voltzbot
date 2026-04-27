@@ -1,0 +1,26 @@
+Versi 5.2.0
+
+Add new fitur
+* tesbutawarna ✅
+* aiimg ✅
+* toanime ✅
+* tobotak ✅
+* tohijab ✅
+* tohitam ✅
+* tomirror ✅
+* antitagswgc ✅
+* antitagswgc2 ✅
+* listultah ✅
+* cekuser ✅
+* migrasi database json -> sqllite ✅
+
+Fix Bug
+- afk ✅
+- antitagsw ✅
+- detectqr ✅
+- ig ✅
+- badword ✅
+- on waktusholat ✅
+- backup ✅
+
+

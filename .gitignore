@@ -1,0 +1,7 @@
+node_modules/
+session/
+tmp/
+logs_panel/
+restaring.txt
+*.log
+database/temporary_db/
